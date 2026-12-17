@@ -1,6 +1,6 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Tools làngzyjir_",
+  "packageName": "com.web2apk.toolslangzyjirb63r",
+  "orientation": "portrait",
+  "permissions": []
 }
